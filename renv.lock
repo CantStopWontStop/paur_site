@@ -1208,7 +1208,7 @@
     },
     "rmarkdown": {
       "Package": "rmarkdown",
-      "Version": "2.32",
+      "Version": "2.33",
       "Source": "Repository",
       "Repository": "CRAN",
       "Requirements": [
@@ -1227,7 +1227,7 @@
         "xfun",
         "yaml"
       ],
-      "Hash": "b1ca7a0b03d962df0a17e8079cbaa376"
+      "Hash": "34dbbc74e8b0a9eb62b265e911494411"
     },
     "rstudioapi": {
       "Package": "rstudioapi",
